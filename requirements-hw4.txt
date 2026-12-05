@@ -1,0 +1,6 @@
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+python-dotenv>=1.0
+requests
+clickhouse-connect
+psutil; sys_platform == "win32"
